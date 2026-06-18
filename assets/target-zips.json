@@ -1,0 +1,3152 @@
+{
+  "offer_id": 8913,
+  "updated": "2026-06-18T00:05:50.587960+00:00",
+  "zips": [
+    {
+      "zip": "38004",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38006",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38010",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38011",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38012",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38015",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38019",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38023",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38041",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38049",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38053",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38055",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38058",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38063",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38069",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38071",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38083",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38305",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38308",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38378",
+      "area": "Tipton"
+    },
+    {
+      "zip": "38002",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38014",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38016",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38018",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38029",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38036",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38088",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38104",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38111",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38112",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38117",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38119",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38120",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38122",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38124",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38133",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38134",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38135",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38137",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38138",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38139",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38141",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38157",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38166",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38168",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38174",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38175",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38177",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38182",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38183",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38184",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38187",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38193",
+      "area": "Memphis"
+    },
+    {
+      "zip": "37501",
+      "area": "Memphis"
+    },
+    {
+      "zip": "37544",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38017",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38027",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38028",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38066",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38101",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38103",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38105",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38106",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38107",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38109",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38113",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38114",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38116",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38118",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38125",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38126",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38127",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38130",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38131",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38132",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38136",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38145",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38148",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38150",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38151",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38152",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38159",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38161",
+      "area": "Memphis"
+    },
+    {
+      "zip": "38001",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38007",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38008",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38021",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38030",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38034",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38037",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38039",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38040",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38042",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38044",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38047",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38050",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38052",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38054",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38059",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38061",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38067",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38070",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38075",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38077",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38080",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38201",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38220",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38221",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38222",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38223",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38224",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38225",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38226",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38229",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38230",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38231",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38232",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38233",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38235",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38236",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38237",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38238",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38240",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38241",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38242",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38251",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38253",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38254",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38255",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38256",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38257",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38258",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38259",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38260",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38271",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38301",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38302",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38303",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38310",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38311",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38313",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38314",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38315",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38316",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38317",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38318",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38320",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38321",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38324",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38326",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38327",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38328",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38329",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38330",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38331",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38332",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38333",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38334",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38336",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38337",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38338",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38339",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38340",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38341",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38342",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38343",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38344",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38345",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38346",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38347",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38348",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38351",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38352",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38355",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38356",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38357",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38358",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38359",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38361",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38362",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38363",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38365",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38366",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38367",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38368",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38369",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38370",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38371",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38372",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38374",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38375",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38376",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38377",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38379",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38380",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38381",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38382",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38387",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38388",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38389",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38390",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38391",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38392",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38393",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38425",
+      "area": "Jackson"
+    },
+    {
+      "zip": "38475",
+      "area": "Jackson"
+    },
+    {
+      "zip": "40003",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40010",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40014",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40018",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40022",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40025",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40026",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40027",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40031",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40032",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40041",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40056",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40059",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40065",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40066",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40067",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40076",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40077",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40109",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40118",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40121",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40129",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40150",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40159",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40160",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40165",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40166",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40177",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40201",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40202",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40203",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40204",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40205",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40206",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40207",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40208",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40209",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40213",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40214",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40215",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40216",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40217",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40218",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40219",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40220",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40221",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40222",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40223",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40224",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40225",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40228",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40229",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40231",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40232",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40233",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40241",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40242",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40243",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40245",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40250",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40251",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40252",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40253",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40255",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40256",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40257",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40258",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40259",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40261",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40266",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40268",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40269",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40270",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40272",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40280",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40281",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40282",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40283",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40285",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40287",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40289",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40290",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40291",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40292",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40293",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40294",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40295",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40296",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40297",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40298",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40299",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40347",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40383",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40384",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40385",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40403",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40404",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40405",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40409",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40456",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40461",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40473",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40475",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40476",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40502",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40503",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40504",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40505",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40506",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40507",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40508",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40509",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40510",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40511",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40512",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40513",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40514",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40515",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40516",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40517",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40522",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40523",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40524",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40526",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40533",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40536",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40544",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40550",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40555",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40574",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40575",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40576",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40577",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40578",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40579",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40580",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40581",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40582",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40583",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40588",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40591",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40598",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40601",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40602",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40603",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40604",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40618",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40619",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40620",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40621",
+      "area": "Louisville"
+    },
+    {
+      "zip": "40622",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42501",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42502",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42503",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42518",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42519",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42533",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42544",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42553",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42558",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42564",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42567",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42701",
+      "area": "Louisville"
+    },
+    {
+      "zip": "42702",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47104",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47106",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47111",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47126",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47129",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47130",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47131",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47132",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47133",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47134",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47141",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47144",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47147",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47162",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47163",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47172",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47190",
+      "area": "Louisville"
+    },
+    {
+      "zip": "47199",
+      "area": "Louisville"
+    },
+    {
+      "zip": "37011",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37013",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37015",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37025",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37046",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37080",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37085",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37086",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37087",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37088",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37115",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37116",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37128",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37130",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37133",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37135",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37143",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37174",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37179",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37187",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37189",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37201",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37202",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37203",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37204",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37206",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37207",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37208",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37209",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37210",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37211",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37212",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37213",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37216",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37217",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37218",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37219",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37222",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37224",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37227",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37228",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37232",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37234",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37235",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37236",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37240",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37242",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37243",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37244",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "37246",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "38401",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "38402",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "38476",
+      "area": "Murfreesboro"
+    },
+    {
+      "zip": "35175",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35601",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35602",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35603",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35609",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35610",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35611",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35612",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35613",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35614",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35615",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35620",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35647",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35648",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35649",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35652",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35671",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35699",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35739",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35741",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35742",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35748",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35749",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35750",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35754",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35756",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35757",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35758",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35759",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35760",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35761",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35762",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35763",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35767",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35773",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35775",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35801",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35802",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35803",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35804",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35805",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35806",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35807",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35808",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35809",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35810",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35811",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35813",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35814",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35815",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35816",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35824",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35893",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35894",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35895",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35897",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35898",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35747",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35812",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35896",
+      "area": "Huntsville"
+    },
+    {
+      "zip": "35015",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35043",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35048",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35068",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35071",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35116",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35119",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35123",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35124",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35126",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35173",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35201",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35202",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35203",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35204",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35205",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35206",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35207",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35208",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35209",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35210",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35212",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35213",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35215",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35216",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35217",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35219",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35220",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35222",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35223",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35226",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35229",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35232",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35233",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35234",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35235",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35236",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35237",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35238",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35242",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35243",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35244",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35246",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35249",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35253",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35255",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35259",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35260",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35261",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35266",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35270",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35282",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35283",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35285",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35287",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35288",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35290",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35291",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35292",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35293",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35294",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35295",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35296",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35297",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35298",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35004",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35007",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35052",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35054",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35094",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35120",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35125",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35128",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35137",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35144",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35146",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35147",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35176",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35185",
+      "area": "Birmingham"
+    },
+    {
+      "zip": "35010",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "35011",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "35089",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36013",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36024",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36026",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36029",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36039",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36052",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36064",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36065",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36075",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36078",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36083",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36087",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36088",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36801",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36803",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36804",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36830",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36831",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36832",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36849",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36850",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36852",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36853",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36858",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36861",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36862",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36866",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36879",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36022",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36025",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36057",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36092",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36093",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36110",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36117",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36118",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36132",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36135",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36140",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36141",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36142",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36177",
+      "area": "Montgomery"
+    },
+    {
+      "zip": "36191",
+      "area": "Montgomery"
+    }
+  ],
+  "city_zips": {
+    "louisville-ky": [
+      "40003",
+      "40010",
+      "40014",
+      "40018",
+      "40022",
+      "40025",
+      "40026",
+      "40027",
+      "40031",
+      "40032",
+      "40041",
+      "40056",
+      "40059",
+      "40065",
+      "40066",
+      "40067",
+      "40076",
+      "40077",
+      "40109",
+      "40118",
+      "40121",
+      "40129",
+      "40150",
+      "40159",
+      "40160",
+      "40165",
+      "40166",
+      "40177",
+      "40201",
+      "40202",
+      "40203",
+      "40204",
+      "40205",
+      "40206",
+      "40207",
+      "40208",
+      "40209",
+      "40213",
+      "40214",
+      "40215",
+      "40216",
+      "40217",
+      "40218",
+      "40219",
+      "40220",
+      "40221",
+      "40222",
+      "40223",
+      "40224",
+      "40225",
+      "40228",
+      "40229",
+      "40231",
+      "40232",
+      "40233",
+      "40241",
+      "40242",
+      "40243",
+      "40245",
+      "40250",
+      "40251",
+      "40252",
+      "40253",
+      "40255",
+      "40256",
+      "40257",
+      "40258",
+      "40259",
+      "40261",
+      "40266",
+      "40268",
+      "40269",
+      "40270",
+      "40272",
+      "40280",
+      "40281",
+      "40282",
+      "40283",
+      "40285",
+      "40287",
+      "40289",
+      "40290",
+      "40291",
+      "40292",
+      "40293",
+      "40294",
+      "40295",
+      "40296",
+      "40297",
+      "40298",
+      "40299",
+      "40347",
+      "40383",
+      "40384",
+      "40385",
+      "40403",
+      "40404",
+      "40405",
+      "40409",
+      "40456",
+      "40461",
+      "40473",
+      "40475",
+      "40476",
+      "40502",
+      "40503",
+      "40504",
+      "40505",
+      "40506",
+      "40507",
+      "40508",
+      "40509",
+      "40510",
+      "40511",
+      "40512",
+      "40513",
+      "40514",
+      "40515",
+      "40516",
+      "40517",
+      "40522",
+      "40523",
+      "40524",
+      "40526",
+      "40533",
+      "40536",
+      "40544",
+      "40550",
+      "40555",
+      "40574",
+      "40575",
+      "40576",
+      "40577",
+      "40578",
+      "40579",
+      "40580",
+      "40581",
+      "40582",
+      "40583",
+      "40588",
+      "40591",
+      "40598",
+      "40601",
+      "40602",
+      "40603",
+      "40604",
+      "40618",
+      "40619",
+      "40620",
+      "40621",
+      "40622",
+      "42501",
+      "42502",
+      "42503",
+      "42518",
+      "42519",
+      "42533",
+      "42544",
+      "42553",
+      "42558",
+      "42564",
+      "42567",
+      "42701",
+      "42702",
+      "47104",
+      "47106",
+      "47111",
+      "47126",
+      "47129",
+      "47130",
+      "47131",
+      "47132",
+      "47133",
+      "47134",
+      "47141",
+      "47144",
+      "47147",
+      "47162",
+      "47163",
+      "47172",
+      "47190",
+      "47199"
+    ],
+    "memphis-tn": [
+      "37501",
+      "37544",
+      "38002",
+      "38004",
+      "38006",
+      "38010",
+      "38011",
+      "38012",
+      "38014",
+      "38015",
+      "38016",
+      "38017",
+      "38018",
+      "38019",
+      "38023",
+      "38027",
+      "38028",
+      "38029",
+      "38036",
+      "38041",
+      "38049",
+      "38053",
+      "38055",
+      "38058",
+      "38063",
+      "38066",
+      "38069",
+      "38071",
+      "38083",
+      "38088",
+      "38101",
+      "38103",
+      "38104",
+      "38105",
+      "38106",
+      "38107",
+      "38109",
+      "38111",
+      "38112",
+      "38113",
+      "38114",
+      "38116",
+      "38117",
+      "38118",
+      "38119",
+      "38120",
+      "38122",
+      "38124",
+      "38125",
+      "38126",
+      "38127",
+      "38130",
+      "38131",
+      "38132",
+      "38133",
+      "38134",
+      "38135",
+      "38136",
+      "38137",
+      "38138",
+      "38139",
+      "38141",
+      "38145",
+      "38148",
+      "38150",
+      "38151",
+      "38152",
+      "38157",
+      "38159",
+      "38161",
+      "38166",
+      "38168",
+      "38174",
+      "38175",
+      "38177",
+      "38182",
+      "38183",
+      "38184",
+      "38187",
+      "38193",
+      "38305",
+      "38308",
+      "38378"
+    ],
+    "huntsville-al": [
+      "35175",
+      "35601",
+      "35602",
+      "35603",
+      "35609",
+      "35610",
+      "35611",
+      "35612",
+      "35613",
+      "35614",
+      "35615",
+      "35620",
+      "35647",
+      "35648",
+      "35649",
+      "35652",
+      "35671",
+      "35699",
+      "35739",
+      "35741",
+      "35742",
+      "35747",
+      "35748",
+      "35749",
+      "35750",
+      "35754",
+      "35756",
+      "35757",
+      "35758",
+      "35759",
+      "35760",
+      "35761",
+      "35762",
+      "35763",
+      "35767",
+      "35773",
+      "35775",
+      "35801",
+      "35802",
+      "35803",
+      "35804",
+      "35805",
+      "35806",
+      "35807",
+      "35808",
+      "35809",
+      "35810",
+      "35811",
+      "35812",
+      "35813",
+      "35814",
+      "35815",
+      "35816",
+      "35824",
+      "35893",
+      "35894",
+      "35895",
+      "35896",
+      "35897",
+      "35898"
+    ],
+    "birmingham-al": [
+      "35004",
+      "35007",
+      "35015",
+      "35043",
+      "35048",
+      "35052",
+      "35054",
+      "35068",
+      "35071",
+      "35094",
+      "35116",
+      "35119",
+      "35120",
+      "35123",
+      "35124",
+      "35125",
+      "35126",
+      "35128",
+      "35137",
+      "35144",
+      "35146",
+      "35147",
+      "35173",
+      "35176",
+      "35185",
+      "35201",
+      "35202",
+      "35203",
+      "35204",
+      "35205",
+      "35206",
+      "35207",
+      "35208",
+      "35209",
+      "35210",
+      "35212",
+      "35213",
+      "35215",
+      "35216",
+      "35217",
+      "35219",
+      "35220",
+      "35222",
+      "35223",
+      "35226",
+      "35229",
+      "35232",
+      "35233",
+      "35234",
+      "35235",
+      "35236",
+      "35237",
+      "35238",
+      "35242",
+      "35243",
+      "35244",
+      "35246",
+      "35249",
+      "35253",
+      "35255",
+      "35259",
+      "35260",
+      "35261",
+      "35266",
+      "35270",
+      "35282",
+      "35283",
+      "35285",
+      "35287",
+      "35288",
+      "35290",
+      "35291",
+      "35292",
+      "35293",
+      "35294",
+      "35295",
+      "35296",
+      "35297",
+      "35298"
+    ],
+    "jackson-ms": [
+      "38001",
+      "38007",
+      "38008",
+      "38021",
+      "38030",
+      "38034",
+      "38037",
+      "38039",
+      "38040",
+      "38042",
+      "38044",
+      "38047",
+      "38050",
+      "38052",
+      "38054",
+      "38059",
+      "38061",
+      "38067",
+      "38070",
+      "38075",
+      "38077",
+      "38080",
+      "38201",
+      "38220",
+      "38221",
+      "38222",
+      "38223",
+      "38224",
+      "38225",
+      "38226",
+      "38229",
+      "38230",
+      "38231",
+      "38232",
+      "38233",
+      "38235",
+      "38236",
+      "38237",
+      "38238",
+      "38240",
+      "38241",
+      "38242",
+      "38251",
+      "38253",
+      "38254",
+      "38255",
+      "38256",
+      "38257",
+      "38258",
+      "38259",
+      "38260",
+      "38271",
+      "38301",
+      "38302",
+      "38303",
+      "38310",
+      "38311",
+      "38313",
+      "38314",
+      "38315",
+      "38316",
+      "38317",
+      "38318",
+      "38320",
+      "38321",
+      "38324",
+      "38326",
+      "38327",
+      "38328",
+      "38329",
+      "38330",
+      "38331",
+      "38332",
+      "38333",
+      "38334",
+      "38336",
+      "38337",
+      "38338",
+      "38339",
+      "38340",
+      "38341",
+      "38342",
+      "38343",
+      "38344",
+      "38345",
+      "38346",
+      "38347",
+      "38348",
+      "38351",
+      "38352",
+      "38355",
+      "38356",
+      "38357",
+      "38358",
+      "38359",
+      "38361",
+      "38362",
+      "38363",
+      "38365",
+      "38366",
+      "38367",
+      "38368",
+      "38369",
+      "38370",
+      "38371",
+      "38372",
+      "38374",
+      "38375",
+      "38376",
+      "38377",
+      "38379",
+      "38380",
+      "38381",
+      "38382",
+      "38387",
+      "38388",
+      "38389",
+      "38390",
+      "38391",
+      "38392",
+      "38393",
+      "38425",
+      "38475"
+    ],
+    "murfreesboro-tn": [
+      "37011",
+      "37013",
+      "37015",
+      "37025",
+      "37046",
+      "37080",
+      "37085",
+      "37086",
+      "37087",
+      "37088",
+      "37115",
+      "37116",
+      "37128",
+      "37130",
+      "37133",
+      "37135",
+      "37143",
+      "37174",
+      "37179",
+      "37187",
+      "37189",
+      "37201",
+      "37202",
+      "37203",
+      "37204",
+      "37206",
+      "37207",
+      "37208",
+      "37209",
+      "37210",
+      "37211",
+      "37212",
+      "37213",
+      "37216",
+      "37217",
+      "37218",
+      "37219",
+      "37222",
+      "37224",
+      "37227",
+      "37228",
+      "37232",
+      "37234",
+      "37235",
+      "37236",
+      "37240",
+      "37242",
+      "37243",
+      "37244",
+      "37246",
+      "38401",
+      "38402",
+      "38476"
+    ],
+    "montgomery-al": [
+      "35010",
+      "35011",
+      "35089",
+      "36013",
+      "36022",
+      "36024",
+      "36025",
+      "36026",
+      "36029",
+      "36039",
+      "36052",
+      "36057",
+      "36064",
+      "36065",
+      "36075",
+      "36078",
+      "36083",
+      "36087",
+      "36088",
+      "36092",
+      "36093",
+      "36110",
+      "36117",
+      "36118",
+      "36132",
+      "36135",
+      "36140",
+      "36141",
+      "36142",
+      "36177",
+      "36191",
+      "36801",
+      "36803",
+      "36804",
+      "36830",
+      "36831",
+      "36832",
+      "36849",
+      "36850",
+      "36852",
+      "36853",
+      "36858",
+      "36861",
+      "36862",
+      "36866",
+      "36879"
+    ]
+  }
+}
